@@ -1,27 +1,30 @@
 # Warscribe Feedback
 
-This is the place to report bugs, request features, and flag data issues for all Warscribe companion apps.
+Report a bug, ask for a feature or flag wrong data for any Warscribe app here.
 
-**The apps:**
-- [AoS Tracker](https://aos.warscribe.app) — Age of Sigmar 4th Edition
-- [40k Tracker](https://40k.warscribe.app) — Warhammer 40,000 10th Edition
-- [Spearhead Tracker](https://spearhead.warscribe.app) — Spearhead
-- [The Old World Tracker](https://tow.warscribe.app) — Warhammer: The Old World
-- [Path to Glory](https://ptg.warscribe.app) — AoS Path to Glory Campaigns
+**The apps**
 
-## How to report a bug
+- [Age of Sigmar](https://aos.warscribe.app)
+- [Spearhead](https://spearhead.warscribe.app)
+- [Path to Glory](https://ptg.warscribe.app)
+- [The Old World](https://tow.warscribe.app)
+- [40K](https://40k.warscribe.app)
 
-Click **New Issue** and pick the right template:
+Each one runs in your browser on a phone, tablet or computer, installs from there, and works offline.
 
-- **Bug Report** — something's broken or behaving unexpectedly
-- **Data Issue** — wrong points, missing units, incorrect ability text, etc.
-- **Feature Request** — ideas for new features or improvements
+## Reporting something
 
-Include as much detail as you can — which app, what you were doing, and what went wrong. Screenshots and army list text are really helpful.
+Click **New issue** and pick one:
+
+- **Bug report**: something is broken, or doesn't do what you expected.
+- **Data issue**: wrong points, a missing unit or option, or rules text that isn't right.
+- **Feature request**: an idea for something new, or a way to make something better.
+
+Say which app, what you were doing and what happened. A screenshot helps, and so does your list as text (Share, then As text).
 
 ## What happens next
 
-Every report gets read. Bug fixes and data corrections typically ship within a day or two. Feature requests get tracked and prioritised based on how many people ask for the same thing.
+Every report is read. A fix goes out as soon as it's ready: reload the app once to get it.
 
 ## Quick links
 

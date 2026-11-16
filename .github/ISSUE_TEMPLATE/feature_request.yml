@@ -6,14 +6,14 @@ body:
   - type: dropdown
     id: tracker
     attributes:
-      label: Which tracker?
+      label: Which app?
       options:
-        - "AoS (aos.warscribe.app)"
-        - "40k (40k.warscribe.app)"
+        - "Age of Sigmar (aos.warscribe.app)"
         - "Spearhead (spearhead.warscribe.app)"
-        - "The Old World (tow.warscribe.app)"
         - "Path to Glory (ptg.warscribe.app)"
-        - "All / General"
+        - "The Old World (tow.warscribe.app)"
+        - "40K (40k.warscribe.app)"
+        - "All of them"
     validations:
       required: true
 

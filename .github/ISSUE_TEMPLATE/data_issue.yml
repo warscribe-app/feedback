@@ -6,13 +6,13 @@ body:
   - type: dropdown
     id: tracker
     attributes:
-      label: Which tracker?
+      label: Which app?
       options:
-        - "AoS (aos.warscribe.app)"
-        - "40k (40k.warscribe.app)"
+        - "Age of Sigmar (aos.warscribe.app)"
         - "Spearhead (spearhead.warscribe.app)"
-        - "The Old World (tow.warscribe.app)"
         - "Path to Glory (ptg.warscribe.app)"
+        - "The Old World (tow.warscribe.app)"
+        - "40K (40k.warscribe.app)"
     validations:
       required: true
 
@@ -28,7 +28,7 @@ body:
     id: description
     attributes:
       label: What's wrong?
-      description: Describe the data issue — wrong points, missing unit, incorrect ability text, etc.
+      description: "What's wrong: wrong points, a missing unit or option, rules text that isn't right"
       placeholder: "e.g. Clanrats show 100 pts but should be 80 pts"
     validations:
       required: true
